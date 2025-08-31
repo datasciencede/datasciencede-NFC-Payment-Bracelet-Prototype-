@@ -1,0 +1,29 @@
+{
+  "name": "TapPay Bracelet",
+  "version": "1.0.0-demo",
+  "description": "Contactless NFC payment bracelet prototype for hackathon demonstration",
+  "mode": "demo",
+  "features": [
+    "NFC Contactless Payments",
+    "Web3.auth.in Integration", 
+    "Multi-factor Authentication",
+    "Real-time Transaction Processing",
+    "Device Management",
+    "Low Transaction Fees"
+  ],
+  "tech_stack": {
+    "frontend": "React + TypeScript",
+    "styling": "Tailwind CSS v4",
+    "components": "Shadcn/ui",
+    "icons": "Lucide React"
+  },
+  "demo_stats": {
+    "users": "10,000+",
+    "transactions": "500K+",
+    "avg_speed": "1.8s",
+    "fees_saved": "$2M+",
+    "rating": "4.9/5"
+  },
+  "hackathon_ready": true,
+  "backend_required": false
+}

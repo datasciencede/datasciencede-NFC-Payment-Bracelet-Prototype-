@@ -1,0 +1,1 @@
+// File removed - TapPay runs in demo mode
